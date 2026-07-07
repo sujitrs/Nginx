@@ -9,6 +9,7 @@ sudo systemctl enable nginx
 ## Configuration in reverse proxy
 ```
 sudo nano /etc/nginx/sites-available/<<DOMAIN>>
+sudo vi /etc/nginx/sites-available/<<DOMAIN>>
 ```
 ```
 server {
