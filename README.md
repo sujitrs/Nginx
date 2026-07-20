@@ -59,7 +59,11 @@ sudo certbot --nginx -d <<DOMAIN>> -d www.<<DOMAIN>>
 ```
 sudo certbot renew --dry-run
 ```
+```
 
+tail -f /var/log/nginx/access.log
+
+```
 
 
 
