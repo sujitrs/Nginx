@@ -6,6 +6,17 @@ sudo apt install nginx
 sudo systemctl start nginx
 sudo systemctl enable nginx
 ```
+## Configuration in static server
+```
+
+server {
+    listen 80;
+    server_name open-tech.in www.open-tech.in;
+
+    root /var/www/pdf;
+}
+```
+
 ## Configuration in reverse proxy
 ```
 sudo nano /etc/nginx/sites-available/<<DOMAIN>>
